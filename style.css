@@ -206,7 +206,7 @@ button { font: inherit; color: inherit; }
   display: flex; flex-direction: column; justify-content: center;
   max-width: var(--max); margin: 0 auto; padding: 120px var(--gutter) 80px;
 }
-.hero__title { font-size: clamp(64px, 11.5vw, 210px); color: var(--white); }
+.hero__title { font-size: clamp(64px, min(11.5vw, calc((100vh - 430px) / 2.8)), 210px); color: var(--white); }
 .hero__title em { color: var(--sapphire); }
 .hero__sub { max-width: 46ch; margin: 34px 0 0; font-size: clamp(17px, 1.4vw, 21px); color: #C9E2E6; }
 .hero__scroll {
